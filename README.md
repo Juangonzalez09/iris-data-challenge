@@ -1,20 +1,17 @@
-# Introduction 
-TODO: Give a short introduction of your project. Let this section explain the objectives or the motivation behind this project. 
+# iris-data-challenge
 
-# Getting Started
-TODO: Guide users through getting your code up and running on their own system. In this section you can talk about:
-1.	Installation process
-2.	Software dependencies
-3.	Latest releases
-4.	API references
+Prueba técnica para el rol de **Líder de Datos (Senior)**.
 
-# Build and Test
-TODO: Describe and show how to build your code and run the tests. 
+Este repositorio contiene el material del reto, organizado en tres módulos:
 
-# Contribute
-TODO: Explain how other users and developers can contribute to make your code better. 
+- `aws-Resrcs/` — Infraestructura como código (CloudFormation).
+- `sql/` — Scripts SQL (SQL Server).
+- `spark/` — Job de PySpark y sus fuentes de datos (`spark/datos/`).
 
-If you want to learn more about creating good readme files then refer the following [guidelines](https://docs.microsoft.com/en-us/azure/devops/repos/git/create-a-readme?view=azure-devops). You can also seek inspiration from the below readme files:
-- [ASP.NET Core](https://github.com/aspnet/Home)
-- [Visual Studio Code](https://github.com/Microsoft/vscode)
-- [Chakra Core](https://github.com/Microsoft/ChakraCore)
+## Pasos a seguir
+
+Las instrucciones completas —qué hacer en cada módulo, cómo ejecutarlo, qué entregar y el plazo—
+están en el **documento de Word que te envió el reclutador**. Guíate por ese documento de principio a fin.
+
+Trabaja sobre este repositorio, aplica buenas prácticas (commits claros y frecuentes) y deja tus
+cambios en la rama `master`.
